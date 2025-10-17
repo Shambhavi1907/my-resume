@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hobbies — Shambhavi Raj</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background-color: #ffe6f0; /* softer light pink */
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-text">Shambhavi Raj</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="personal.html" class="nav-link">Personal</a>
+        <a href="skill.html" class="nav-link">Skills</a>
+        <a href="education.html" class="nav-link">Education</a>
+        <a href="hobbies.html" class="nav-link active">Hobbies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page">
+      <h1>About Me</h1>
+      <p>Hi! I am <strong>Shambhavi Raj</strong>, currently pursuing <strong>B.Tech, 3rd Year</strong> at <strong>Pimpri Chinchwad University, Pune</strong>. I love exploring technology, working on coding projects, and learning new things every day.</p>
+
+      <h2>Contact Me</h2>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:shambhavi16123@gmail.com">shambhavi16123@gmail.com</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/Shambhavi1907" target="_blank">https://github.com/Shambhavi1907</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shambhavi-raj-4b7039294/" target="_blank">https://www.linkedin.com/in/shambhavi-raj-4b7039294/</a></li>
+      </ul>
+
+      <h2>Hobbies & Interests</h2>
+      <ul class="hobby-list">
+        <li><strong>Reading:</strong> I enjoy novels, articles, and exploring new ideas through books.</li>
+        <li><strong>Coding & Projects:</strong> Building small web apps and experimenting with new technologies.</li>
+        <li><strong>Music:</strong> Listening to music helps me relax and stay creative.</li>
+        <li><strong>Traveling & Photography:</strong> Capturing moments and exploring new places.</li>
+      </ul>
+
+      <h3>Projects & Fun</h3>
+      <p>I love working on personal coding projects and sharing them on GitHub. They help me learn new skills and explore different technologies.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year5"></span> Shambhavi Raj</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year5').textContent = new Date().getFullYear();
+    (function markActive() {
+      const links = document.querySelectorAll('.main-nav .nav-link');
+      const path = location.pathname.split('/').pop() || 'index.html';
+      links.forEach(a => {
+        if (a.getAttribute('href') === path) a.classList.add('active');
+      });
+    })();
+  </script>
+</body>
+</html>

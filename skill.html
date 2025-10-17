@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skills — Shambhavi Raj</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-text">Shambhavi Raj</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="personal.html" class="nav-link">Personal</a>
+        <a href="skill.html" class="nav-link active">Skills</a>
+        <a href="education.html" class="nav-link">Education</a>
+        <a href="hobbies.html" class="nav-link">Hobbies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page">
+      <h1>Skills</h1>
+      <p>Below are some of the technical and soft skills I have developed:</p>
+
+      <ul class="skill-list">
+        <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>Frameworks:</strong> React, Bootstrap</li>
+        <li><strong>Backend:</strong> Node.js, Python (Flask/Django)</li>
+        <li><strong>Tools:</strong> Git, VS Code, Linux</li>
+        <li><strong>Soft skills:</strong> Communication, teamwork, problem-solving, adaptability</li>
+      </ul>
+
+      <h3>Projects & Progress</h3>
+      <p>I actively work on coding projects and personal experiments to strengthen my skills. You can find them on my <a href="https://github.com/Shambhavi1907" target="_blank">GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year3"></span> Shambhavi Raj</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year3').textContent = new Date().getFullYear();
+    (function markActive() {
+      const links = document.querySelectorAll('.main-nav .nav-link');
+      const path = location.pathname.split('/').pop() || 'index.html';
+      links.forEach(a => {
+        if (a.getAttribute('href') === path) a.classList.add('active');
+      });
+    })();
+  </script>
+</body>
+</html>

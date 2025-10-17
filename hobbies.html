@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hobbies — Shambhavi Raj</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f0ff;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #5a2d82;
+    }
+
+    .hobby-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .hobby-item {
+      display: flex;
+      align-items: center;
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .hobby-item img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .hobby-text {
+      padding: 15px;
+      flex: 1;
+    }
+
+    .site-footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 15px;
+      background: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <!-- header code same as index.html -->
+  </header>
+
+  <main class="container">
+    <section class="page">
+      <h1>My Hobbies & Interests</h1>
+      <ul class="hobby-list">
+        <li class="hobby-item">
+          <img src="reading.jpg" alt="Reading books">
+          <div class="hobby-text">
+            <strong>Reading:</strong> I enjoy novels, articles, and exploring new ideas through books.
+          </div>
+        </li>
+
+        <li class="hobby-item">
+          <img src="coding.jpg" alt="Coding and projects">
+          <div class="hobby-text">
+            <strong>Coding & Projects:</strong> Building small web apps and experimenting with new technologies.
+          </div>
+        </li>
+
+        <li class="hobby-item">
+          <img src="travel.jpg" alt="Traveling and photography">
+          <div class="hobby-text">
+            <strong>Traveling & Photography:</strong> Capturing moments and exploring new places.
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year5"></span> Shambhavi Raj</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year5').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

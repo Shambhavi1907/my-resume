@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shambhavi Raj - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Layout for hero section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .hero-text {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .hero-text h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .hero-text p {
+            margin-bottom: 20px;
+        }
+
+        .hero .profile-pic {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .links a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #0077b5;
+            font-weight: bold;
+        }
+
+        /* Center quick links */
+        .quick-links {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .links-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .links-grid a {
+            text-decoration: none;
+            color: white;
+            background: #0077b5;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+
+        .links-grid a:hover {
+            background: #005983;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 15px;
+            background: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>Shambhavi Raj</h1>
+        <ul>
+            <li><a href="personal.html">Personal Info</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skill.html">Skills</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <!-- Left: Text -->
+        <div class="hero-text">
+            <h2>Hello, I'm Shambhavi</h2>
+            <p>3rd Year B.Tech CSE Student at Pimpri Chinchwad University, Pune. Learning Web Development and building interactive applications.</p>
+            <div class="links">
+                <a href="https://linkedin.com/in/shambhavi-raj-4b7039294" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Shambhavi1907" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Right: Image -->
+        <img src="me.jpeg" alt="Shambhavi Raj" class="profile-pic">
+    </header>
+
+    <!-- Quick Links to Sections -->
+    <section class="quick-links">
+        <h2>Explore My Portfolio</h2>
+        <div class="links-grid">
+            <a href="personal.html">Personal Info</a>
+            <a href="education.html">Education</a>
+            <a href="skill.html">Skills</a>
+            <a href="hobbies.html">Hobbies</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Shambhavi Raj</p>
+    </footer>
+</body>
+</html>

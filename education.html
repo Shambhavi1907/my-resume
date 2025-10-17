@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Education — Shambhavi Raj</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background-color: #ffe6f0; /* light pink */
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .site-header, .site-footer {
+      background: #ffb6c1;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    .site-header .brand-text {
+      font-weight: bold;
+      font-size: 20px;
+      color: #222;
+    }
+
+    .main-nav {
+      margin-top: 10px;
+    }
+
+    .main-nav .nav-link {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #222;
+      font-weight: bold;
+    }
+
+    .main-nav .active {
+      color: #b30059;
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 30px auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #b30059;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #ffccd5;
+      color: #222;
+    }
+
+    tr:nth-child(even) {
+      background: #fff0f5;
+    }
+
+    .site-footer {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-text">Shambhavi Raj</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="personal.html" class="nav-link">Personal</a>
+        <a href="skill.html" class="nav-link">Skills</a>
+        <a href="education.html" class="nav-link active">Education</a>
+        <a href="hobbies.html" class="nav-link">Hobbies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page">
+      <h1>Education</h1>
+
+      <table>
+        <tr>
+          <th>Level</th>
+          <th>Institute / Board</th>
+          <th>Year</th>
+          <th>Details</th>
+        </tr>
+        <tr>
+          <td>B.Tech (Computer Science & Engineering)</td>
+          <td>Pimpri Chinchwad University, Pune</td>
+          <td>2025 – Present</td>
+          <td>Currently in 3rd year. Studying Data Structures, Algorithms, DBMS, OS, CN, Web Development.</td>
+        </tr>
+        <tr>
+          <td>Senior Secondary (Class 12)</td>
+          <td>CBSE</td>
+          <td>2023</td>
+          <td>Subjects: Physics, Chemistry, Mathematics, Computer Science, English</td>
+        </tr>
+        <tr>
+          <td>Secondary (Class 10)</td>
+          <td>ICSE</td>
+          <td>2021</td>
+          <td>Strong foundation in Mathematics and Science.</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year4"></span> Shambhavi Raj</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year4').textContent = new Date().getFullYear();
+    (function markActive() {
+      const links = document.querySelectorAll('.main-nav .nav-link');
+      const path = location.pathname.split('/').pop() || 'index.html';
+      links.forEach(a => {
+        if (a.getAttribute('href') === path) a.classList.add('active');
+      });
+    })();
+  </script>
+</body>
+</html>
